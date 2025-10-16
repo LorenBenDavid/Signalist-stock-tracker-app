@@ -21,18 +21,18 @@ const UserDropdown = () => {
         router.push("/sign-in");
     }
 
-    const user = {name: ' John' , email: 'contact@gmail.com'};
+    const user = {name: 'John' , email: 'contact@gmail.com'};
     return(
         <DropdownMenu>
             <DropdownMenuTrigger asChild>
-                <Button variant="ghost" className=" flex items-center gap-3 text-gray-4 hover:text-yellow-500">
+                <Button variant="ghost" className=" flex items-center gap-3 text-gray-400 hover:text-yellow-500">
                     <Avatar className="h-8 w-8">
                         <AvatarImage src="https://i.pinimg.com/474x/a2/70/ff/a270ffc71a87d7faa26c3491141c7196.jpg" />
                         <AvatarFallback className="bg-yellow-500 text-yellow-900 text-sm font-bold">
                             {user.name[0]}
                         </AvatarFallback>
                     </Avatar>
-                    <div className="hidden md:flex flex-col item-start">
+                    <div className="hidden md:flex flex-col items-start">
                         <span className='text-base font-medium text-gray-400'>
                             {user.name}
                         </span>
@@ -42,7 +42,7 @@ const UserDropdown = () => {
             </DropdownMenuTrigger>
             <DropdownMenuContent className="text-gray-400">
                 <DropdownMenuLabel>
-                    <div className="flex relative item-center gap-3 py-2">
+                    <div className="flex relative items-center gap-3 py-2">
                         <Avatar className="h-9 w-9">
                             <AvatarImage src="https://i.pinimg.com/474x/a2/70/ff/a270ffc71a87d7faa26c3491141c7196.jpg" />
                             <AvatarFallback className="bg-yellow-500 text-yellow-900 text-sm font-bold">
